@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pickle Courts"
+  short_description: "Book Life Time courts with saved member accounts"
+  default_prompt: "Use $pickle-courts to help me book a pickleball court."

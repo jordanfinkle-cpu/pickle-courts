@@ -1,0 +1,29 @@
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+
+# Local credentials, sessions, reservations, and runtime state
+.env
+.env.*
+private/
+accounts/
+attempts/
+runs/
+runtime/
+work/
+outputs/
+*.json
+*.jsonl
+*.log
+*.lock
+*.dmg
+*.sparseimage
+*.sparsebundle/
+*.zip
+*.pem
+*.key
